@@ -2400,7 +2400,8 @@ const PRECO = {
   C1: [15, 'Deck de 4,5 m² à parte'], C2: [24, 'Varanda de 8 m² à parte'], C3: [25, 'Varanda de 39 m² à parte'], C4: [34.2, 'Deck de itaúba de 12,5 m² à parte'],
 };
 const brl = (v) => 'R$ ' + Math.round(v).toLocaleString('pt-BR');
-const valor = (m) => brl(PRECO[m.id][0] * 2860);
+const VALORES_MODELOS = {"A1":38740,"A2":64280,"A3":120350,"A4":111680,"B1":244750,"B2":137460,"B3":85940,"C1":42780,"C2":68750,"C3":71640,"C4":97950};
+ const valor = (m) => brl(VALORES_MODELOS[m.id]);
 const PUBLIC = document.documentElement.dataset.site === 'jp';
 const WA = '5548991520331';
 const lastInGroup = { A: 'A1', B: 'B1', C: 'C1' };
